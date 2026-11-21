@@ -11,6 +11,10 @@
 
 ## 最小目录使用原则
 
-如果当前工作目录是 game-upscale-8k-engine 但是你的文件是为了测试 vibe-style-video-gen-v3 准备的，请不要把测试文件放在 game-upscale-8k-engine 下面。
+如果当前工作目录是 game-upscale-8k-engine 但是你的文件是为了测试子目录 vibe-style-video-gen-v3 准备的，请不要把测试文件放在 game-upscale-8k-engine 下面。·    
 
-把文件放在需要它的目录并且最小化原则，如果该项目下有 docs/ddaily 目录，且该文件不是给该项目全局使用的，请放在对应日期编号的文件夹内如果没有请先创建。
+把文件放在需要它的目录并且最小化原则，如果该项目下有 docs/daily 目录，且该文件不是给该项目全局使用的，请放在对应日期编号的文件夹内如果没有请先创建。
+
+## 文档组织
+
+涉及 `docs/daily` 或 `docs/sdd/daily` 的文档组织时，必须先读取 `docs/AGENTS.md` 的「daily 目录组织约定」章节。
